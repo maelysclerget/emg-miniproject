@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+.vscode/
+
+# NinaPro data must be downloaded locally and must not be committed
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.mat
+*.h5
+*.hdf5
+
+# Generated figures, metrics, and trained models
+results/**
+!results/.gitkeep
+!results/**/.gitkeep
+models/
+*.joblib
+*.pkl
+
+# Local assignment brief
+Miniproject 2026.pdf

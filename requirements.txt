@@ -1,0 +1,18 @@
+# Numerical computing and NinaPro MATLAB-file loading
+numpy>=1.26,<3
+scipy>=1.11,<2
+h5py>=3.10,<4
+pandas>=2.1,<3
+
+# Visualization
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+
+# Machine learning (SVM, random forest, and gradient boosting)
+scikit-learn>=1.4,<2
+joblib>=1.3,<2
+
+# Notebooks and progress reporting
+jupyterlab>=4,<5
+ipykernel>=6,<8
+tqdm>=4.66,<5
