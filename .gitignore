@@ -1,6 +1,11 @@
 # macOS
 .DS_Store
 
+# Data files
+data/raw/*
+data/processed/*
+*.mat
+
 # Python bytecode and caches
 __pycache__/
 *.py[cod]
@@ -50,3 +55,4 @@ models/
 
 # Local assignment brief
 Miniproject 2026.pdf
+sdata201453.pdf
