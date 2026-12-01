@@ -18,6 +18,7 @@ htmlcov/
 
 # Virtual environments and local configuration
 .venv/
+env_emg/
 venv/
 env/
 .env
