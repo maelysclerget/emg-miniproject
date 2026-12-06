@@ -47,8 +47,7 @@ data/processed/**
 *.hdf5
 
 # Generated figures, metrics, and trained models
-results/**
-!results/.gitkeep
+results/!results/.gitkeep
 !results/**/.gitkeep
 models/
 *.joblib
