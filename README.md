@@ -8,9 +8,11 @@ This NX-421 project uses surface electromyography (EMG) to predict finger moveme
 2. **Cross-subject classification (planned).** Test whether a classifier trained on other DB1 subjects generalizes to an unseen subject. Compare leave-one-subject-out performance across all 27 subjects and examine how performance changes as more subjects are added to training.
 3. **Joint-angle regression (planned).** Use sliding-window EMG features from NinaPro DB8 subject 1 to predict five joint angles with a Random Forest regressor.
 
-## Available notebook
+## Available notebooks
 
-[Part 1 — Single-subject classification](notebooks/part1_single_subject.ipynb) covers Questions 1–6. It is the only notebook currently in the repository.
+- [Part 1 — Single-subject classification](notebooks/part1_single_subject.ipynb) covers Questions 1–6.
+- [Part 2 — Cross-subject classification](notebooks/part2_cross_subject.ipynb) covers Questions 1-5.
+- [Part 3 — Joint-angle regression](notebooks/part3_regression.ipynb) covers Question 1-6.
 
 ## Setup
 
@@ -23,10 +25,10 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-## Run the notebook in VS Code
+## Run the notebooks in VS Code
 
 1. Open the repository folder in VS Code with the Microsoft Python and Jupyter extensions installed.
-2. Open `notebooks/part1_single_subject.ipynb`.
+2. Open the notebook you want to run: [Part 1](notebooks/part1_single_subject.ipynb), [Part 2](notebooks/part2_cross_subject.ipynb), or [Part 3](notebooks/part3_regression.ipynb).
 3. Run the cells in order, or use **Run All**.
 
 ## NinaPro data
